@@ -28,10 +28,10 @@ await incord.inagent.dispatch(
   {
     platform: "whatsapp",
     recipient: "+15551234567",
-    body: "Release v0.2.0 is live.",
+    body: "Release v0.2.2 is live.",
     draft_only: true,
   },
-  { idempotencyKey: "msg-release-020" },
+  { idempotencyKey: "msg-release-022" },
 );
 
 // 3. Trigger daily briefing or undo a recent action within 30s
@@ -55,15 +55,15 @@ briefing = incord.inagent.daily_briefing()
 ---
 
 ## Key Capabilities
-- **Approval-gated autonomy + 30-second Undo** — Every risky outbound action requires approval or stays undoable within a 30-second safety window.
-- **Multi-channel connectors** — Native Rust WhatsApp, Discord, Email (IMAP/SMTP), X/Social scheduling, and Google Calendar free/busy + booking.
+- **Approval-gated autonomy + 30-second Undo** — Every risky outbound action requires approval or stays undoable within a 30-second safety window, paired with Watchman's configurable guard escalation limits.
+- **Multi-channel connectors** — Native Rust WhatsApp, Discord, Email (IMAP/SMTP), X/Social scheduling with browser cookies, live GitHub OAuth repos/issues, connectors context API, and Google Calendar free/busy + booking.
 - **Grounded in Inmem DNA & Inveda live data** — Drafts replies and briefings in the owner's voice with zero paid search API tax.
 
 ## Links
-- **Official SDK (TypeScript & Python):** https://github.com/incordai/incord-sdk
+- **Official SDK v0.2.2 (TypeScript & Python):** https://github.com/incordai/incord-sdk
 - **npm:** https://www.npmjs.com/package/@incordai/sdk
 - **PyPI:** https://pypi.org/project/incord-sdk/
 - **Documentation:** https://incord.ai/docs
 - **Benchmarks:** https://incord.ai/benchmarks · https://github.com/incordai/watchman-benchmarks
-- **Watchman Desktop (bundles Inagent + Inmem + Insi + Inveda + Incode):** https://incord.ai/download
+- **Watchman v1.0.8 (Desktop + Linux Headless CLI bundling Inagent + Inmem + Insi + Inveda + Incode + Inbrowse):** https://incord.ai/download
 - **Security & Vulnerability Reports:** security@incord.ai
